@@ -9,17 +9,17 @@
 
 - 🤝 I’m looking for help with [Nothing](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)
 
-- 👨‍💻 All of my projects are available at [https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)
+- 👨‍💻 All of my projects are available at [My Projects](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)
 
-- 📝 I regularly write articles on [https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)
+- 📝 I regularly write articles on [Articles](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)
 
 - 💬 Ask me about **that**
 
-- 📫 How to reach me **dih@dih.com**
+- 📫 How to reach me **idk**
 
-- 📄 Know about my experiences [https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)
+- 📄 Know about my experiences [Here](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)
 
-- ⚡ Fun fact **https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif**
+- ⚡ Fun fact **[Here is the fun fact](https://c.tenor.com/NkREwRhR13cAAAAd/tenor.gif)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
